@@ -1,7 +1,7 @@
 'use strict';
 const stage=document.getElementById('stage'),music=document.getElementById('music'),topbar=document.getElementById('topbar'),footer=document.getElementById('footer'),progress=document.getElementById('progress');
 const NEW_YEAR=Date.parse('2027-01-01T00:00:00+05:30');
-const rotations=new Set([1,2,3,4,5,6,16,17,18,20,22,24,25,26]);
+const rotations=new Set([1,2,3,4,5,6,16,17,18,20,22,24,25,26,27]);
 const src=n=>'photos/'+String(n).padStart(2,'0')+'.webp';
 const photo=(n,cls='',alt='A memory of Sai Prasanth and Ramya')=>'<div class="photo '+cls+'"><img '+(rotations.has(n)?'class="rot" ':'')+'src="'+src(n)+'" alt="'+alt+'" decoding="async"></div>';
 const dots=(n,i)=>'<div class="dots" aria-label="Page '+(i+1)+' of '+n+'">'+Array.from({length:n},(_,j)=>'<i class="'+(i===j?'on':'')+'"></i>').join('')+'</div>';
